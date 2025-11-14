@@ -1,0 +1,70 @@
+Application link:
+https://gemini.google.com/share/7eebd1b7dd41
+description:
+Prompt to Create Application
+
+Prompt:
+
+> Create a mobile and web application called “EcoGuardian AI” – a Smart Waste Management and Recycling Assistant that uses artificial intelligence to help users identify, sort, and recycle waste properly.
+
+Goal: To reduce pollution, improve hygiene, and increase public awareness about proper waste management and recycling.
+
+Core Features:
+
+1. AI Waste Detection:
+
+Allow users to upload or scan a photo of waste.
+
+The AI model classifies it as biodegradable, recyclable, or hazardous.
+
+2. Recycling Guidance:
+
+Provide step-by-step disposal and recycling instructions.
+
+Suggest nearby waste collection or recycling centers using GPS.
+
+3. User Dashboard:
+
+Track user activity (waste sorted, recycled items, etc.).
+
+Show environmental impact (like CO₂ saved or items recycled).
+
+4. Awareness and Education:
+
+Display daily eco-tips, videos, and quizzes to build recycling habits.
+
+Offer community challenges and reward points for eco-actions.
+
+5. Notifications and Reminders:
+
+Remind users of local waste collection schedules.
+
+Send alerts for community clean-up drives and recycling events.
+
+Design Requirements:
+
+Eco-friendly UI (green, white, and blue color scheme).
+
+Simple, clean, and modern design.
+
+Include chatbot for quick waste-related queries.
+
+
+Technology Stack (suggested):
+
+Frontend: React Native (mobile) / React.js (web)
+
+Backend: Node.js or Python Flask
+
+Database: Firebase or MongoDB
+
+AI Model: TensorFlow / OpenAI Vision API for image recognition
+
+APIs: Google Maps API for recycling center locations
+
+
+Output:
+
+A functional prototype or app layout (with screen flow, design, and sample AI logic).
+
+Include dashboard mockups and AI detection flow.
